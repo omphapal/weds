@@ -254,11 +254,9 @@ export default function App() {
               <img src={coupleArt} width="700" height="1050" loading="lazy" decoding="async" alt="पारंपरिक महाराष्ट्रीयन वेशातील वधू-वरांचे चित्र" />
             </div>
             <div className="couple-names">
-              <p className="role">चिरंजीव</p>
-              <p className="full-name">पवन रविकांत अडकुरकर</p>
+              <p className="full-name">{'चि.\u00A0पवन रविकांत अडकुरकर'}</p>
               <p className="and">आणि</p>
-              <p className="role">सौभाग्यकांक्षिणी</p>
-              <p className="full-name">निकिता हनमंत पाटील</p>
+              <p className="full-name">{'चि.\u00A0सौ.का.\u00A0निकिता हनमंत पाटील'}</p>
             </div>
             <p className="invitation-close">यांच्या शुभविवाह सोहळ्यास आपण आवर्जून उपस्थित राहावे.</p>
           </div>
