@@ -14,11 +14,11 @@ export type WeddingEvent = {
 export const events: WeddingEvent[] = [
   {
     id: 'haldi',
-    title: 'हळदी समारंभ',
+    title: 'साखरपुडा व हळदी समारंभ',
     weekday: 'रविवार',
     dateLabel: '२९ नोव्हेंबर २०२६',
-    timeLabel: 'सायंकाळी ७:०० वाजता',
-    start: '2026-11-29T19:00:00+05:30',
+    timeLabel: 'सायंकाळी ५:०० वाजता',
+    start: '2026-11-29T17:00:00+05:30',
     theme: 'haldi',
   },
   {
@@ -26,8 +26,8 @@ export const events: WeddingEvent[] = [
     title: 'शुभविवाह सोहळा',
     weekday: 'सोमवार',
     dateLabel: '३० नोव्हेंबर २०२६',
-    timeLabel: 'दुपारी १२:०० वाजता',
-    start: '2026-11-30T12:00:00+05:30',
+    timeLabel: 'दुपारी १:२१ वाजता',
+    start: '2026-11-30T13:21:00+05:30',
     theme: 'wedding',
   },
 ];
